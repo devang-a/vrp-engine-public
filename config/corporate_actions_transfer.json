@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider_adjustment_asof": "2026-11-23",
+  "limitations": [
+    "Explicit verified schedule, not an exchange-wide corporate-action database",
+    "Inverse scaling restores nominal units but cannot recover precision lost in the broker's adjusted candles",
+    "RELIANCE pre-demerger broker scaling inferred from independent NSE extremes and the issuer's 95.32 percent cost allocation; checked separately from actual share counts"
+  ],
+  "actions": [
+    {
+      "instrument_id": "NSE:EQ:RELIANCE",
+      "ex_date": "2023-07-20",
+      "shares_per_old_share": 1,
+      "price_multiplier_numerator": 10000,
+      "price_multiplier_denominator": 9532,
+      "inverse_volume_adjustment": true,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "https://rilstaticasset.akamaized.net/sites/default/files/2023-08/SEIntimation_ApportionmentofCost_0.pdf"
+    },
+    {
+      "instrument_id": "NSE:EQ:RELIANCE",
+      "ex_date": "2024-10-28",
+      "shares_per_old_share": 2,
+      "source": "https://nsearchives.nseindia.com/content/circulars/FAOP64621.pdf"
+    },
+    {
+      "instrument_id": "NSE:EQ:HDFCBANK",
+      "ex_date": "2025-08-26",
+      "shares_per_old_share": 2,
+      "source": "https://www.nseindia.in/get-quote/equity/HDFCBANK/Hdfc-Bank-Ltd"
+    },
+    {
+      "instrument_id": "NSE:EQ:BAJFINANCE",
+      "ex_date": "2025-06-16",
+      "shares_per_old_share": 10,
+      "source": "https://nsearchives.nseindia.com/content/circulars/FAOP68547.pdf",
+      "old_transport_key": "NSE_EQ|INE296A01024",
+      "current_transport_key": "NSE_EQ|INE296A01032"
+    },
+    {
+      "instrument_id": "NSE:EQ:KOTAKBANK",
+      "ex_date": "2026-01-14",
+      "shares_per_old_share": 5,
+      "source": "https://nsearchives.nseindia.com/content/circulars/CML72216.pdf",
+      "old_transport_key": "NSE_EQ|INE237A01028",
+      "current_transport_key": "NSE_EQ|INE237A01036"
+    },
+    {
+      "instrument_id": "NSE:EQ:MAZDOCK",
+      "ex_date": "2024-12-27",
+      "shares_per_old_share": 2,
+      "old_transport_key": "NSE_EQ|INE249Z01012",
+      "current_transport_key": "NSE_EQ|INE249Z01020",
+      "source": "https://www.msei.in/SX-Content/Circulars/2024/December/Circular-16513.pdf"
+    },
+    {
+      "instrument_id": "NSE:EQ:ITC",
+      "ex_date": "2025-01-06",
+      "shares_per_old_share": 1,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "https://itcportal.com/content/dam/itc-corporate/pdfs/proposed-demerger-of-hotels-business/Apportionment%20of%20cost%20of%20acquisition%20of%20Ordinary%20Shares%20of%20ITC%20Limited%20and%20Equity%20Shares%20of%20ITC%20Hotels%20Limited%20-%20Revised.pdf",
+      "note": "Sampled broker prices already nominal; no price/volume multiplier inferred from cost allocation"
+    },
+    {
+      "instrument_id": "NSE:EQ:VEDL",
+      "ex_date": "2026-05-01",
+      "shares_per_old_share": 1,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "https://nsearchives.nseindia.com/corporate/VEDL_16052026123241_VEDLSEIntimationCostofApportionmentsigned.pdf",
+      "note": "History reset for reorganization; independent price audit must determine whether broker rescaling is needed"
+    }
+  ],
+  "excluded_instruments": [
+    {
+      "instrument_id": "NSE:EQ:VEDL",
+      "reason": "Unresolved pre-2026 provider price scaling: independent 2024-08-12 extremes imply approx1.048745 nominal/broker factor, inconsistent with known share/cost-allocation factors. Quarantined before performance evaluation; no replacement."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "provider_adjustment_asof": "2026-11-23",
+  "limitations": ["Explicit verified schedule, not an exchange-wide corporate-action database", "Inverse scaling restores nominal units but cannot recover precision lost in the broker's adjusted candles", "RELIANCE pre-demerger broker scaling inferred from independent NSE extremes and the issuer's 95.32 percent cost allocation; checked separately from actual share counts"],
+  "actions": [
+    {"instrument_id":"NSE:EQ:RELIANCE","ex_date":"2023-07-20","shares_per_old_share":1,"price_multiplier_numerator":10000,"price_multiplier_denominator":9532,"inverse_volume_adjustment":true,"reset_history":true,"exclude_session":true,"source":"https://rilstaticasset.akamaized.net/sites/default/files/2023-08/SEIntimation_ApportionmentofCost_0.pdf"},
+    {"instrument_id":"NSE:EQ:RELIANCE","ex_date":"2024-10-28","shares_per_old_share":2,"source":"https://nsearchives.nseindia.com/content/circulars/FAOP64621.pdf"},
+    {"instrument_id":"NSE:EQ:HDFCBANK","ex_date":"2025-08-26","shares_per_old_share":2,"source":"https://www.nseindia.in/get-quote/equity/HDFCBANK/Hdfc-Bank-Ltd"},
+    {"instrument_id":"NSE:EQ:BAJFINANCE","ex_date":"2025-06-16","shares_per_old_share":10,"source":"https://nsearchives.nseindia.com/content/circulars/FAOP68547.pdf","old_transport_key":"NSE_EQ|INE296A01024","current_transport_key":"NSE_EQ|INE296A01032"},
+    {"instrument_id":"NSE:EQ:KOTAKBANK","ex_date":"2026-01-14","shares_per_old_share":5,"source":"https://nsearchives.nseindia.com/content/circulars/CML72216.pdf","old_transport_key":"NSE_EQ|INE237A01028","current_transport_key":"NSE_EQ|INE237A01036"}
+  ]
+}

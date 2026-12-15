@@ -1,0 +1,11 @@
+[package]
+name = "daytrader-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+flate2 = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+rusqlite = { version = "=0.32.1", features = ["bundled"] }
+sha2 = "=0.10.9"

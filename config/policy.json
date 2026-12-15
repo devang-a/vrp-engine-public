@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "mode": "paper_only",
+  "live_execution_enabled": false,
+  "data_provider": "upstox_v3_analytics_readonly",
+  "execution_venue": "paper_matching_engine",
+  "planned_live_execution_venue": "kotak_neo_api_v2",
+  "planned_fee_profile": "kotak_api_zero",
+  "ai_portfolio_daily_db_ro": "/path/to/ai-portfolio/data/derived/eq_daily.sqlite",
+  "books": {
+    "equity_mis": {
+      "initial_capital_inr": 25000.0,
+      "max_leverage": 3.0,
+      "max_risk_per_trade_pct": 1.0,
+      "daily_loss_limit_pct": 2.0,
+      "intraday_trailing_dd_limit_pct": 2.5,
+      "max_open_positions": 3,
+      "max_single_position_notional_pct": 100.0
+    },
+    "index_fno": {
+      "initial_capital_inr": 100000.0,
+      "max_leverage": 1.0,
+      "max_risk_per_trade_pct": 1.5,
+      "daily_loss_limit_pct": 2.5,
+      "intraday_trailing_dd_limit_pct": 3.0,
+      "max_open_positions": 2,
+      "max_net_delta_notional_inr": 300000.0,
+      "require_defined_risk_hedges_for_shorts": true
+    }
+  },
+  "sebi_and_session": {
+    "max_orders_per_second": 8,
+    "max_orders_per_minute": 15,
+    "fat_finger_price_collar_pct": 3.0,
+    "market_protection_bps": {
+      "EQUITY_MIS": 50,
+      "INDEX_FUTURE": 50,
+      "INDEX_OPTION": 150
+    },
+    "session_open_ist": "09:15:00",
+    "entry_start_ist": "09:20:00",
+    "no_new_entries_ist": "15:10:00",
+    "hard_flatten_ist": "15:12:00",
+    "broker_rms_cutoff_ist": "15:20:00",
+    "session_close_ist": "15:30:00",
+    "stale_feed_timeout_sec": 10.0,
+    "max_consecutive_reconcile_mismatches": 2
+  },
+  "simulation": {
+    "base_latency_ms": 80,
+    "latency_jitter_ms": 30,
+    "max_bar_volume_participation": 0.05,
+    "default_equity_half_spread_bps": 4.0,
+    "default_option_half_spread_bps": 25.0,
+    "impact_bps_per_pct_bar_vol": 2.5
+  }
+}

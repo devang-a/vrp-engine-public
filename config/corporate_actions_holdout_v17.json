@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "provider_adjustment_asof": "2026-11-23",
+  "limitations": [
+    "Explicit verified schedule backed by NSE corporate_actions_official records and independent daily high/low audits across all 30 holdout-v17 instruments",
+    "Inverse scaling restores nominal units but cannot recover precision lost in the broker's adjusted candles",
+    "LIQUIDBEES is retained in the original pre-period cohort without retroactive removal; its near-zero ATR naturally keeps it untraded"
+  ],
+  "actions": [
+    {
+      "instrument_id": "NSE:EQ:CDSL",
+      "ex_date": "2024-08-23",
+      "shares_per_old_share": 2,
+      "source": "NSE corporate_actions_official: Bonus 1:1, ex_date 2024-08-23"
+    },
+    {
+      "instrument_id": "NSE:EQ:VBL",
+      "ex_date": "2024-09-12",
+      "shares_per_old_share": 1,
+      "price_multiplier_numerator": 5,
+      "price_multiplier_denominator": 2,
+      "inverse_volume_adjustment": true,
+      "reset_history": true,
+      "exclude_session": true,
+      "old_transport_key": "NSE_EQ|INE200M01021",
+      "current_transport_key": "NSE_EQ|INE200M01039",
+      "source": "NSE corporate_actions_official: Split Rs 5 -> Rs 2 (2.5x), ex_date 2024-09-12"
+    },
+    {
+      "instrument_id": "NSE:EQ:DRREDDY",
+      "ex_date": "2024-10-28",
+      "shares_per_old_share": 5,
+      "old_transport_key": "NSE_EQ|INE089A01023",
+      "current_transport_key": "NSE_EQ|INE089A01031",
+      "source": "NSE corporate_actions_official: Split Rs 5 -> Re 1 (5x), ex_date 2024-10-28"
+    },
+    {
+      "instrument_id": "NSE:EQ:WIPRO",
+      "ex_date": "2024-12-03",
+      "shares_per_old_share": 2,
+      "source": "NSE corporate_actions_official: Bonus 1:1, ex_date 2024-12-03"
+    },
+    {
+      "instrument_id": "NSE:EQ:SHRIRAMFIN",
+      "ex_date": "2025-01-10",
+      "shares_per_old_share": 5,
+      "old_transport_key": "NSE_EQ|INE721A01013",
+      "current_transport_key": "NSE_EQ|INE721A01047",
+      "source": "NSE corporate_actions_official: Split Rs 10 -> Rs 2 (5x), ex_date 2025-01-10"
+    },
+    {
+      "instrument_id": "NSE:EQ:SIEMENS",
+      "ex_date": "2025-04-07",
+      "shares_per_old_share": 1,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "NSE corporate_actions_official: Demerger ex_date 2025-04-07 (raw broker prices verified already nominal)"
+    },
+    {
+      "instrument_id": "NSE:EQ:MOTHERSON",
+      "ex_date": "2025-07-18",
+      "shares_per_old_share": 1,
+      "price_multiplier_numerator": 3,
+      "price_multiplier_denominator": 2,
+      "inverse_volume_adjustment": true,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "NSE corporate_actions_official: Bonus 1:2 (1.5x), ex_date 2025-07-18"
+    },
+    {
+      "instrument_id": "NSE:EQ:ADANIENT",
+      "ex_date": "2025-11-17",
+      "shares_per_old_share": 1,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "NSE corporate_actions_official: Rights 3:25 ex_date 2025-11-17 (raw broker prices verified already nominal)"
+    },
+    {
+      "instrument_id": "NSE:EQ:HDFCAMC",
+      "ex_date": "2025-11-26",
+      "shares_per_old_share": 2,
+      "source": "NSE corporate_actions_official: Bonus 1:1, ex_date 2025-11-26"
+    },
+    {
+      "instrument_id": "NSE:EQ:MCX",
+      "ex_date": "2026-01-02",
+      "shares_per_old_share": 5,
+      "old_transport_key": "NSE_EQ|INE745G01035",
+      "current_transport_key": "NSE_EQ|INE745G01043",
+      "source": "NSE corporate_actions_official: Split Rs 10 -> Rs 2 (5x), ex_date 2026-01-02"
+    },
+    {
+      "instrument_id": "NSE:EQ:TRENT",
+      "ex_date": "2026-06-04",
+      "shares_per_old_share": 1,
+      "price_multiplier_numerator": 3,
+      "price_multiplier_denominator": 2,
+      "inverse_volume_adjustment": true,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "NSE corporate_actions_official: Bonus 1:2 (1.5x), ex_date 2026-06-04"
+    }
+  ],
+  "excluded_instruments": []
+}

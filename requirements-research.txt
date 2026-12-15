@@ -1,0 +1,3 @@
+# Optional offline learning environment; execution and ordinary tests do not use it.
+numpy==2.0.2
+scikit-learn==1.6.1

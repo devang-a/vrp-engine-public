@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "observed_date_ist": "2026-01-01",
+  "region": "asia-south1",
+  "zone": "asia-south1-a",
+  "primary_vm": {
+    "instance_name": "daytrader-recorder",
+    "current_machine_type": "e2-medium",
+    "post_trial_machine_type": "e2-micro",
+    "est_monthly_inr_current": 772.0,
+    "est_monthly_inr_post_trial": 632.0,
+    "schedule": "Mon-Fri 08:45-16:15 IST"
+  },
+  "research_vm": {
+    "instance_name": "daytrader-research",
+    "default_machine_type": "c2d-highcpu-16",
+    "market_hours_machine_type": "c2d-highcpu-8",
+    "global_vcpu_quota": 16,
+    "est_hourly_inr_16vcpu": 62.0,
+    "max_run_hours_cap": 8,
+    "gcs_bucket": "gs://my-vrp-engine-bucket"
+  },
+  "billing_guard": {
+    "account_type": "free_trial_not_upgraded",
+    "auto_charge_on_trial_end": false,
+    "payment_methods_observed": [
+      "Primary billing account",
+      "Secondary billing account"
+    ],
+    "backup_payment_method": false,
+    "manual_autopay_revoke_note": "GCP Free Trial does not auto-charge when it expires. If you later upgrade to a paid billing account, review your billing auto-pay settings and keep the monthly GCP budget alert active.",
+    "welcome_trial_original_inr": 25000.0,
+    "welcome_trial_remaining_inr": 24000.0,
+    "welcome_trial_start_date": "2026-01-01",
+    "welcome_trial_expiry_date": "2026-04-01",
+    "developer_program_grants_count": 8,
+    "developer_program_grant_each_inr": 1000.0,
+    "developer_program_total_inr": 8000.0,
+    "developer_program_expiry_range": "2026-07-01 to 2026-12-31",
+    "monthly_safety_budget_inr": 850.0,
+    "warn_days_before_expiry": 14,
+    "critical_days_before_expiry": 3
+  }
+}

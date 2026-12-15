@@ -1,0 +1,9 @@
+[package]
+name = "daytrader-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+daytrader-core = { path = "../daytrader-core" }
+serde = "1"
+serde_json = "1"

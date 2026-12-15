@@ -1,0 +1,4 @@
+# Optional local-only Web Cockpit dependencies (installed in data/research/ml-venv).
+fastapi==0.128.8
+uvicorn==0.39.0
+httpx==0.28.1

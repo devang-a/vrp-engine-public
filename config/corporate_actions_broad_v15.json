@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "provider_adjustment_asof": "2026-11-23",
+  "limitations": [
+    "Explicit verified schedule backed by NSE official corporate_actions_official records and independent daily high/low audits",
+    "Inverse scaling restores nominal units but cannot recover precision lost in the broker's adjusted candles"
+  ],
+  "actions": [
+    {
+      "instrument_id": "NSE:EQ:ADANIPOWER",
+      "ex_date": "2025-09-22",
+      "shares_per_old_share": 5,
+      "old_transport_key": "NSE_EQ|INE814H01011",
+      "current_transport_key": "NSE_EQ|INE814H01029",
+      "source": "NSE corporate_actions_official: Face Value Split (Sub-Division) Rs 10 -> Rs 2, ex_date 2025-09-22"
+    },
+    {
+      "instrument_id": "NSE:EQ:LICI",
+      "ex_date": "2026-05-29",
+      "shares_per_old_share": 2,
+      "source": "NSE corporate_actions_official: Bonus 1:1, ex_date 2026-05-29"
+    },
+    {
+      "instrument_id": "NSE:EQ:NBCC",
+      "ex_date": "2024-10-07",
+      "shares_per_old_share": 1,
+      "price_multiplier_numerator": 3,
+      "price_multiplier_denominator": 2,
+      "inverse_volume_adjustment": true,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "NSE corporate_actions_official: Bonus 1:2, ex_date 2024-10-07 (3:2 nominal restoration; history reset on ex-date)"
+    },
+    {
+      "instrument_id": "NSE:EQ:HINDUNILVR",
+      "ex_date": "2025-12-05",
+      "shares_per_old_share": 1,
+      "reset_history": true,
+      "exclude_session": true,
+      "source": "NSE corporate_actions_official: Demerger ex_date 2025-12-05 (raw broker prices verified already nominal)"
+    }
+  ],
+  "excluded_instruments": []
+}
